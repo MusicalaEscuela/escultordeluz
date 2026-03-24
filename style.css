@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Evita que aparezca el scroll */
+    background-color: #050505; /* Un fondo casi negro para resaltar la luz */
+}
+
+canvas {
+    display: block;
+    outline: none;
+}
